@@ -1,0 +1,330 @@
+<!DOCTYPE html><html lang="th"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>รายละเอียดรายการและใบเสร็จ — MeeTung (มีตังค์)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4a1936870084db5b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FACC15',
+        'success': '#006D36',
+        'warning': '#B45309',
+        'light-primary': '#006D36',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4ADE80',
+        'light-on-primary-container': '#005E2D',
+        'light-secondary': '#00668A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#40C2FD',
+        'light-on-secondary-container': '#004D6A',
+        'light-tertiary': '#735C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#EBBF00',
+        'light-on-tertiary-container': '#624F00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD5',
+        'light-on-error-container': '#930009',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#0B1C30',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#CBDBF5',
+        'light-surface-bright': '#F8F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF4FF',
+        'light-surface-container': '#E5EEFF',
+        'light-surface-container-high': '#DCE9FF',
+        'light-surface-container-highest': '#D3E4FE',
+        'light-on-surface': '#0B1C30',
+        'light-surface-variant': '#D7E7D6',
+        'light-on-surface-variant': '#3D4A3E',
+        'light-outline': '#6D7B6D',
+        'light-outline-variant': '#BCCABB',
+        'light-inverse-surface': '#213145',
+        'light-inverse-on-surface': '#EAF1FF',
+        'light-inverse-primary': '#4DE082',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#6BFB9A',
+        'dark-on-primary': '#003919',
+        'dark-primary-container': '#4ADE80',
+        'dark-on-primary-container': '#005E2D',
+        'dark-secondary': '#7BD0FF',
+        'dark-on-secondary': '#00354A',
+        'dark-secondary-container': '#00A6E0',
+        'dark-on-secondary-container': '#00374D',
+        'dark-tertiary': '#FFDD75',
+        'dark-on-tertiary': '#3C2F00',
+        'dark-tertiary-container': '#EBBF00',
+        'dark-on-tertiary-container': '#624F00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690004',
+        'dark-error-container': '#930009',
+        'dark-on-error-container': '#FFDAD5',
+        'dark-background': '#031427',
+        'dark-on-background': '#D3E4FE',
+        'dark-surface': '#031427',
+        'dark-surface-dim': '#031427',
+        'dark-surface-bright': '#2A3A4F',
+        'dark-surface-container-lowest': '#000F21',
+        'dark-surface-container-low': '#0B1C30',
+        'dark-surface-container': '#102034',
+        'dark-surface-container-high': '#1B2B3F',
+        'dark-surface-container-highest': '#26364A',
+        'dark-on-surface': '#D3E4FE',
+        'dark-surface-variant': '#3D4A3E',
+        'dark-on-surface-variant': '#BCCABB',
+        'dark-outline': '#869486',
+        'dark-outline-variant': '#3D4A3E',
+        'dark-inverse-surface': '#D3E4FE',
+        'dark-inverse-on-surface': '#213145',
+        'dark-inverse-primary': '#006D36',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Mali"', 'sans-serif'],
+        'headline': ['"Mali"', 'sans-serif'],
+        'title': ['"Noto Sans Thai"', 'sans-serif'],
+        'body': ['"Noto Sans Thai"', 'sans-serif'],
+        'label': ['"Noto Sans Thai"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Mali:wght@600;700&amp;family=Noto+Sans+Thai:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+
+  <div class="min-h-screen w-full max-w-md mx-auto bg-light-surface flex flex-col justify-between pb-gutter-xl">
+
+    <!-- Contextual Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant/40 px-page-margin py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../ledger-and-tax/LedgerAndTax.html" aria-label="กลับไปหน้าสมุดบัญชี" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant/50 hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+        </a>
+        <div class="flex flex-col">
+          <h1 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface leading-none">รายละเอียดรายการ</h1>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">ตรวจสอบและแก้ไขใบเสร็จ</span>
+        </div>
+      </div>
+
+      <span class="inline-flex items-center gap-gutter-xs bg-light-primary-container/25 text-light-on-primary-container px-gutter-sm py-gutter-xs rounded-full">
+        <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">ลดหย่อนภาษีได้</span>
+      </span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-md pb-gutter-xl flex flex-col gap-gutter-md">
+
+      <!-- Transaction Summary Card -->
+      <section class="bg-light-surface-container-lowest rounded-xl p-gutter-md shadow-sm border border-light-outline-variant/50 flex flex-col gap-gutter-sm">
+        <div class="flex items-start justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-12 h-12 rounded-full bg-light-primary-container/25 text-light-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">local_cafe</span>
+            </span>
+            <div>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">เมล็ดกาแฟคั่วกลาง</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-balance">13 ธ.ค. 2569 • สแกนบิล AI</p>
+            </div>
+          </div>
+          <span data-design-text-token="title-lg" class="font-mono text-title-lg text-light-error tabular-nums shrink-0">-฿850.00</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+          <div class="bg-light-surface-container-low rounded-lg p-gutter-sm flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">ยอดก่อน VAT</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">฿794.39</span>
+          </div>
+          <div class="bg-light-surface-container-low rounded-lg p-gutter-sm flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">ภาษีซื้อ (VAT 7%)</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">฿55.61</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Scanned Receipt Photo & OCR Preview -->
+      <section class="bg-light-surface-container-lowest rounded-xl p-gutter-md shadow-sm border border-light-outline-variant/50 flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">รูปใบเสร็จที่แนบไว้</h3>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">อ่าน OCR ครบ 100%</span>
+        </div>
+
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDom543Z_0vlLWMDcIgErQai55b_D8tp8qtuDMXwJ82wOWoHAfia5XThm2wfdYdBIqSI-S_D1wMkanNZEaa8tT8I_33kkwKkbsx-syylR5rs_v7VYPTQYVAuGCqJirVXNkId0iIeGsUS5yhiCunbVWSgEt28o-vjBsAGrtR9GvmFoGy-Hs6y1qI3hHY4UHREq0anrEiH1_TEq2sLCjGrVZ20cv5LZyOqdu9mVa9_ZMWnvGvXBLKcTqIfA" alt="ภาพใบเสร็จรับเงิน เมล็ดกาแฟคั่วกลาง" class="w-full h-48 object-cover rounded-lg border border-light-outline-variant/50" data-stitch-original-src="d749a3f17c166d77===../../images/sample_receipt.jpg">
+
+        <div class="bg-accent/15 border border-accent/40 rounded-lg p-gutter-sm flex items-start gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-md text-light-tertiary shrink-0" aria-hidden="true">auto_awesome</span>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface text-pretty">
+            เลขที่ใบกำกับภาษี INV-2026-8841 • ออกโดย บริษัท โรสเตอร์ สเปเชียลตี้ จำกัด สามารถใช้เคลมภาษีซื้อเดือน ธ.ค. ได้ค่ะ
+          </p>
+        </div>
+      </section>
+
+      <!-- Editable Accounting Fields -->
+      <section class="bg-light-surface-container-lowest rounded-xl p-gutter-md shadow-sm border border-light-outline-variant/50 flex flex-col gap-gutter-sm">
+        <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">แก้ไขการจัดหมวดหมู่</h3>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="detail-category" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">หมวดหมู่บัญชี</label>
+          <select id="detail-category" class="w-full rounded-lg border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+            <option selected>ต้นทุนสินค้าและวัตถุดิบ</option>
+            <option>ค่าบรรจุภัณฑ์และอุปกรณ์ร้าน</option>
+            <option>ค่าโฆษณาและสาธารณูปโภค</option>
+            <option>ค่าอาหารและใช้จ่ายส่วนตัว</option>
+          </select>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="detail-scope" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">ประเภท</label>
+            <select id="detail-scope" class="w-full rounded-lg border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+              <option selected>บัญชีร้านค้า</option>
+              <option>บัญชีส่วนตัว</option>
+            </select>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="detail-account" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">ชำระจากบัญชี</label>
+            <select id="detail-account" class="w-full rounded-lg border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+              <option selected>กสิกรไทย ••4821</option>
+              <option>ไทยพาณิชย์ ••9104</option>
+              <option>เงินสดหน้าร้าน</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="detail-toast" hidden class="bg-light-primary-container/25 text-light-on-primary-container rounded-lg p-gutter-sm flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">check_circle</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">บันทึกการแก้ไขรายการเรียบร้อยแล้วค่ะ</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+          <button type="button" onclick="showDeleteAlert()" class="inline-flex items-center justify-center gap-gutter-xs bg-light-error-container text-light-on-error-container px-gutter-md py-gutter-sm rounded-full hover:opacity-90 transition-opacity duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">delete</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">ลบรายการ</span>
+          </button>
+          <button type="button" onclick="saveDetailChanges()" class="inline-flex items-center justify-center gap-gutter-xs bg-light-primary text-light-on-primary px-gutter-md py-gutter-sm rounded-full shadow-sm hover:bg-light-on-primary-container transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">save</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">บันทึกแก้ไข</span>
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom App Navigation Shell (Active: รายการ) -->
+    <nav aria-label="เมนูหลัก" class="sticky bottom-0 z-20 bg-light-surface-container-lowest border-t border-light-outline-variant/40 px-gutter-sm py-gutter-xs grid grid-cols-5 items-center">
+      <a href="../dashboard/Dashboard.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">pie_chart</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">ภาพรวม</span>
+      </a>
+      <a href="../bank-accounts/BankAccounts.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">account_balance_wallet</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">บัญชี</span>
+      </a>
+      <a href="../voice-and-bill-scan/VoiceAndBillScan.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">mic</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">บันทึก AI</span>
+      </a>
+      <a href="../ledger-and-tax/LedgerAndTax.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-primary">
+        <span class="w-12 h-8 rounded-full bg-light-primary-container/30 flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg text-light-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">receipt_long</span>
+        </span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">รายการ</span>
+      </a>
+      <a href="../profile-settings/ProfileSettings.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">โปรไฟล์</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script>
+    function saveDetailChanges() {
+      const toast = document.getElementById('detail-toast');
+      toast.hidden = false;
+    }
+
+    function showDeleteAlert() {
+      const toast = document.getElementById('detail-toast');
+      toast.className = 'bg-light-error-container text-light-on-error-container rounded-lg p-gutter-sm flex items-center gap-gutter-xs';
+      toast.querySelector('span:last-child').textContent = 'ยกเลิกหรือลบรายการเรียบร้อยแล้ว (ตัวอย่างเดโม)';
+      toast.hidden = false;
+    }
+  </script>
+
+
+</body></html>

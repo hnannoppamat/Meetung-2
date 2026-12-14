@@ -1,0 +1,671 @@
+<!DOCTYPE html><html lang="th"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>วางแผนการเงิน AI — MeeTung (มีตังค์)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4a1936870084db5b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FACC15',
+        'success': '#006D36',
+        'warning': '#B45309',
+        'light-primary': '#006D36',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4ADE80',
+        'light-on-primary-container': '#005E2D',
+        'light-secondary': '#00668A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#40C2FD',
+        'light-on-secondary-container': '#004D6A',
+        'light-tertiary': '#735C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#EBBF00',
+        'light-on-tertiary-container': '#624F00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD5',
+        'light-on-error-container': '#930009',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#0B1C30',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#CBDBF5',
+        'light-surface-bright': '#F8F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF4FF',
+        'light-surface-container': '#E5EEFF',
+        'light-surface-container-high': '#DCE9FF',
+        'light-surface-container-highest': '#D3E4FE',
+        'light-on-surface': '#0B1C30',
+        'light-surface-variant': '#D7E7D6',
+        'light-on-surface-variant': '#3D4A3E',
+        'light-outline': '#6D7B6D',
+        'light-outline-variant': '#BCCABB',
+        'light-inverse-surface': '#213145',
+        'light-inverse-on-surface': '#EAF1FF',
+        'light-inverse-primary': '#4DE082',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#6BFB9A',
+        'dark-on-primary': '#003919',
+        'dark-primary-container': '#4ADE80',
+        'dark-on-primary-container': '#005E2D',
+        'dark-secondary': '#7BD0FF',
+        'dark-on-secondary': '#00354A',
+        'dark-secondary-container': '#00A6E0',
+        'dark-on-secondary-container': '#00374D',
+        'dark-tertiary': '#FFDD75',
+        'dark-on-tertiary': '#3C2F00',
+        'dark-tertiary-container': '#EBBF00',
+        'dark-on-tertiary-container': '#624F00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690004',
+        'dark-error-container': '#930009',
+        'dark-on-error-container': '#FFDAD5',
+        'dark-background': '#031427',
+        'dark-on-background': '#D3E4FE',
+        'dark-surface': '#031427',
+        'dark-surface-dim': '#031427',
+        'dark-surface-bright': '#2A3A4F',
+        'dark-surface-container-lowest': '#000F21',
+        'dark-surface-container-low': '#0B1C30',
+        'dark-surface-container': '#102034',
+        'dark-surface-container-high': '#1B2B3F',
+        'dark-surface-container-highest': '#26364A',
+        'dark-on-surface': '#D3E4FE',
+        'dark-surface-variant': '#3D4A3E',
+        'dark-on-surface-variant': '#BCCABB',
+        'dark-outline': '#869486',
+        'dark-outline-variant': '#3D4A3E',
+        'dark-inverse-surface': '#D3E4FE',
+        'dark-inverse-on-surface': '#213145',
+        'dark-inverse-primary': '#006D36',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Mali"', 'sans-serif'],
+        'headline': ['"Mali"', 'sans-serif'],
+        'title': ['"Noto Sans Thai"', 'sans-serif'],
+        'body': ['"Noto Sans Thai"', 'sans-serif'],
+        'label': ['"Noto Sans Thai"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Mali:wght@600;700&amp;family=Noto+Sans+Thai:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+
+  <div class="min-h-screen w-full max-w-md mx-auto bg-light-surface flex flex-col justify-between pb-gutter-xl">
+
+    <!-- Contextual Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant/40 px-page-margin py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../dashboard/Dashboard.html" aria-label="กลับไปหน้าภาพรวม" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant/50 hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+        </a>
+        <div class="flex flex-col">
+          <h1 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface leading-none">วางแผนและงบประมาณ</h1>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">ผู้ช่วยจัดงบประมาณและเป้าหมายออม</span>
+        </div>
+      </div>
+
+      <span class="inline-flex items-center gap-gutter-xs bg-accent/20 text-light-on-surface px-gutter-sm py-gutter-xs rounded-full border border-accent/40">
+        <span class="material-symbols-outlined text-body-md text-light-tertiary" aria-hidden="true">auto_awesome</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">AI แนะนำ</span>
+      </span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-md pb-gutter-xl flex flex-col gap-gutter-md">
+
+      <!-- Scope Switcher Tabs -->
+      <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full">
+        <div role="tablist" aria-label="เลือกแผนการเงิน" class="grid grid-cols-3 gap-gutter-xs bg-light-surface-container-high p-gutter-xs rounded-full">
+          <button role="tab" id="plan-all" aria-selected="true" tabindex="0" onclick="switchPlanScope(&#39;all&#39;)" class="py-gutter-xs px-gutter-sm rounded-full bg-light-surface-container-lowest text-light-primary shadow-sm transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md">ทั้งหมด</span>
+          </button>
+          <button role="tab" id="plan-shop" aria-selected="false" tabindex="-1" onclick="switchPlanScope(&#39;shop&#39;)" class="py-gutter-xs px-gutter-sm rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md">ร้านค้า</span>
+          </button>
+          <button role="tab" id="plan-personal" aria-selected="false" tabindex="-1" onclick="switchPlanScope(&#39;personal&#39;)" class="py-gutter-xs px-gutter-sm rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md">ส่วนตัว</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Monthly Reserve & Savings Health Hero Card -->
+      <section class="bg-light-surface-container-lowest rounded-xl p-gutter-md shadow-sm border border-light-outline-variant/50 flex flex-col gap-gutter-md">
+        <div class="flex items-start justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">เป้าหมายออม &amp; สำรองเดือนนี้</span>
+            <p id="plan-target-amount" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-primary tabular-nums">฿15,000.00</p>
+          </div>
+          <span class="inline-flex items-center gap-gutter-xs bg-light-primary-container/25 text-light-on-primary-container px-gutter-sm py-gutter-xs rounded-full">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">savings</span>
+            <span id="plan-progress-badge" data-design-text-token="label-md" class="font-label text-label-md tabular-nums">ออมแล้ว 74%</span>
+          </span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="w-full h-3 rounded-full bg-light-surface-container-high overflow-hidden">
+            <div id="plan-progress-bar" class="h-full w-3/4 rounded-full bg-light-primary transition-colors duration-state-change ease-state-change"></div>
+          </div>
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span id="plan-saved-label" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">ออมสะสมเดือนนี้ ฿11,100</span>
+            <span id="plan-remaining-label" data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary tabular-nums">อีก ฿3,900 ครบเป้า</span>
+          </div>
+        </div>
+
+        <!-- AI Accountant Advice Callout -->
+        <div class="bg-accent/15 border border-accent/40 rounded-lg p-gutter-sm flex items-start gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-md text-light-tertiary shrink-0" aria-hidden="true">lightbulb</span>
+          <p id="plan-ai-tip" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface text-pretty">
+            น้องมีตังค์แนะนำ: ลองแบ่งกำไรร้าน 15% เข้ากองทุนสำรองหมุนเวียน และกัน ฿4,210 ไว้จ่ายภาษีสิ้นปีนะคะ
+          </p>
+        </div>
+      </section>
+
+      <!-- Smart Budget Allocation Card -->
+      <section class="bg-light-surface-container-lowest rounded-xl p-gutter-md shadow-sm border border-light-outline-variant/50 flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">สูตรแบ่งเงินอัตโนมัติ</h2>
+          <span id="budget-income-ref" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-secondary tabular-nums">ฐาน ฿84,200</span>
+        </div>
+
+        <!-- Preset Strategy Chips -->
+        <div class="flex flex-wrap items-center gap-gutter-xs" role="group" aria-label="เลือกสูตรแบ่งเงิน">
+          <button type="button" id="preset-balanced" onclick="selectBudgetPreset(&#39;balanced&#39;)" class="inline-flex items-center gap-gutter-xs bg-light-primary text-light-on-primary px-gutter-md py-gutter-xs rounded-full transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-md" class="font-label text-label-md">สมดุล 50/30/20</span>
+          </button>
+          <button type="button" id="preset-saver" onclick="selectBudgetPreset(&#39;saver&#39;)" class="inline-flex items-center gap-gutter-xs bg-light-surface-container-low text-light-on-surface border border-light-outline-variant px-gutter-md py-gutter-xs rounded-full transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+            <span data-design-text-token="label-md" class="font-label text-label-md">เน้นออม 40/40/20</span>
+          </button>
+          <button type="button" id="preset-growth" onclick="selectBudgetPreset(&#39;growth&#39;)" class="inline-flex items-center gap-gutter-xs bg-light-surface-container-low text-light-on-surface border border-light-outline-variant px-gutter-md py-gutter-xs rounded-full transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+            <span data-design-text-token="label-md" class="font-label text-label-md">ขยายร้าน 55/25/20</span>
+          </button>
+        </div>
+
+        <!-- Allocation Bars -->
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">ต้นทุนร้าน &amp; ค่าใช้จ่ายจำเป็น</span>
+              <span id="alloc-needs" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">฿42,100 (50%)</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+              <div id="bar-needs" class="h-full w-1/2 rounded-full bg-light-primary"></div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">เงินออม &amp; สำรองภาษี/ฉุกเฉิน</span>
+              <span id="alloc-savings" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">฿25,260 (30%)</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+              <div id="bar-savings" class="h-full w-1/3 rounded-full bg-accent"></div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">ลงทุนต่อยอด &amp; ความสุขส่วนตัว</span>
+              <span id="alloc-growth" data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">฿16,840 (20%)</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+              <div id="bar-growth" class="h-full w-1/5 rounded-full bg-light-secondary"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Monthly Category Budgets Section -->
+      <section class="bg-light-surface-container-lowest rounded-xl p-gutter-md shadow-sm border border-light-outline-variant/50 flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex flex-col">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">งบประมาณรายหมวดเดือนนี้</h2>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">ใช้ไป ฿45,750 / งบรวม ฿58,000</span>
+          </div>
+          <span class="inline-flex items-center gap-gutter-xs bg-light-secondary-container/25 text-light-secondary px-gutter-sm py-gutter-xs rounded-full">
+            <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">เหลือ ฿12,250</span>
+          </span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <!-- Budget 1: COGS -->
+          <div class="bg-light-surface-container-low rounded-lg p-gutter-sm flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">ต้นทุนสินค้าและวัตถุดิบ</span>
+              <span class="inline-flex items-center bg-light-primary-container/25 text-light-on-primary-container px-gutter-sm py-gutter-xs rounded-full">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">78% ปกติ</span>
+              </span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+              <div class="h-full w-3/4 rounded-full bg-light-primary"></div>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">฿21,960</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">งบที่ตั้งไว้ ฿28,000</span>
+            </div>
+          </div>
+
+          <!-- Budget 2: Ads & Utilities (Near Limit) -->
+          <div class="bg-light-surface-container-low rounded-lg p-gutter-sm flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">ค่าโฆษณาและสาธารณูปโภค</span>
+              <span class="inline-flex items-center bg-accent/25 text-light-tertiary px-gutter-sm py-gutter-xs rounded-full">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">92% ใกล้เต็มงบ</span>
+              </span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+              <div class="h-full w-11/12 rounded-full bg-accent"></div>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">฿12,810</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">งบที่ตั้งไว้ ฿14,000</span>
+            </div>
+          </div>
+
+          <!-- Budget 3: Personal & Food -->
+          <div class="bg-light-surface-container-low rounded-lg p-gutter-sm flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">ค่าอาหารและใช้จ่ายส่วนตัว</span>
+              <span class="inline-flex items-center bg-light-secondary-container/25 text-light-secondary px-gutter-sm py-gutter-xs rounded-full">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">69% ปกติ</span>
+              </span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+              <div class="h-full w-2/3 rounded-full bg-light-secondary"></div>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">฿10,980</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">งบที่ตั้งไว้ ฿16,000</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Financial Goals Section -->
+      <section class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">เป้าหมายการเงินของฉัน</h2>
+          <button type="button" onclick="openGoalModal()" class="inline-flex items-center gap-gutter-xs bg-light-primary text-light-on-primary px-gutter-md py-gutter-xs rounded-full shadow-sm hover:bg-light-on-primary-container transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">add</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md">เพิ่มเป้าหมาย</span>
+          </button>
+        </div>
+
+        <div id="goals-list" class="flex flex-col gap-gutter-sm">
+          <!-- Goal 1 -->
+          <article class="bg-light-surface-container-lowest rounded-xl p-gutter-md shadow-sm border border-light-outline-variant/50 flex flex-col gap-gutter-sm">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-10 h-10 rounded-full bg-light-primary-container/25 text-light-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_balance</span>
+                </span>
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">กองทุนสำรองฉุกเฉินร้านค้า</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">เก็บเดือนละ ฿5,000 • อีก 3 เดือนครบ</p>
+                </div>
+              </div>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary tabular-nums">75%</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+              <div class="h-full w-3/4 rounded-full bg-light-primary"></div>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">฿45,000</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">เป้าหมาย ฿60,000</span>
+            </div>
+          </article>
+
+          <!-- Goal 2 -->
+          <article class="bg-light-surface-container-lowest rounded-xl p-gutter-md shadow-sm border border-light-outline-variant/50 flex flex-col gap-gutter-sm">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-10 h-10 rounded-full bg-accent/25 text-light-tertiary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">receipt_long</span>
+                </span>
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">สำรองจ่ายภาษีเงินได้สิ้นปี</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">เก็บเดือนละ ฿4,210 • ครบกำหนด มี.ค. 70</p>
+                </div>
+              </div>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-tertiary tabular-nums">74%</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+              <div class="h-full w-3/4 rounded-full bg-accent"></div>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">฿18,500</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">เป้าหมาย ฿25,000</span>
+            </div>
+          </article>
+
+          <!-- Goal 3 -->
+          <article class="bg-light-surface-container-lowest rounded-xl p-gutter-md shadow-sm border border-light-outline-variant/50 flex flex-col gap-gutter-sm">
+            <div class="flex items-start justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-10 h-10 rounded-full bg-light-secondary-container/25 text-light-secondary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">coffee_maker</span>
+                </span>
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">ซื้อเครื่องชงกาแฟใหม่</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">เก็บเดือนละ ฿5,500 • อีก 6 เดือนครบ</p>
+                </div>
+              </div>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary tabular-nums">40%</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+              <div class="h-full w-2/5 rounded-full bg-light-secondary"></div>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">฿22,000</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">เป้าหมาย ฿55,000</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 3-Month Cashflow Forecast -->
+      <section class="bg-light-surface-container-lowest rounded-xl p-gutter-md shadow-sm border border-light-outline-variant/50 flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">คาดการณ์เงินคงเหลือ 3 เดือน</h2>
+          <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">trending_up</span>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-sm">
+          <div class="bg-light-surface-container-low rounded-lg p-gutter-sm flex flex-col gap-gutter-xs items-center text-center">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">ม.ค. 70</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">+฿41,200</span>
+          </div>
+          <div class="bg-light-surface-container-low rounded-lg p-gutter-sm flex flex-col gap-gutter-xs items-center text-center">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">ก.พ. 70</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">+฿43,800</span>
+          </div>
+          <div class="bg-light-surface-container-low rounded-lg p-gutter-sm flex flex-col gap-gutter-xs items-center text-center">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">มี.ค. 70</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">+฿46,500</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom App Navigation Shell (Identical to sibling screens, Active: ภาพรวม) -->
+    <nav aria-label="เมนูหลัก" class="sticky bottom-0 z-20 bg-light-surface-container-lowest border-t border-light-outline-variant/40 px-gutter-sm py-gutter-xs grid grid-cols-5 items-center">
+      <a href="../dashboard/Dashboard.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-primary">
+        <span class="w-12 h-8 rounded-full bg-light-primary-container/30 flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg text-light-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">pie_chart</span>
+        </span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">ภาพรวม</span>
+      </a>
+      <a href="../bank-accounts/BankAccounts.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">account_balance_wallet</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">บัญชี</span>
+      </a>
+      <a href="../voice-and-bill-scan/VoiceAndBillScan.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">mic</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">บันทึก AI</span>
+      </a>
+      <a href="../ledger-and-tax/LedgerAndTax.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">receipt_long</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">รายการ</span>
+      </a>
+      <a href="../currency-settings/CurrencySettings.html" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">โปรไฟล์</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <!-- Add New Financial Goal Modal -->
+  <div id="goal-modal" hidden class="fixed inset-0 z-30 bg-light-scrim/40 flex items-center justify-center p-page-margin">
+    <div role="dialog" aria-modal="true" aria-labelledby="goal-modal-title" class="w-full max-w-sm bg-light-surface-container-lowest rounded-xl p-gutter-md shadow-md border border-light-outline-variant/50 flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <h2 id="goal-modal-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">เพิ่มเป้าหมายการเงินใหม่</h2>
+        <button type="button" onclick="closeGoalModal()" aria-label="ปิดหน้าต่าง" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface hover:bg-light-surface-container">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <form onsubmit="addNewGoal(event)" class="flex flex-col gap-gutter-sm">
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="goal-name-input" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">ชื่อเป้าหมาย</label>
+          <input id="goal-name-input" type="text" required placeholder="เช่น กองทุนแต่งร้านใหม่" class="w-full rounded-lg border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="goal-target-input" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">ยอดเป้าหมาย (฿)</label>
+            <input id="goal-target-input" type="number" required min="100" placeholder="30000" class="w-full rounded-lg border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="goal-monthly-input" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">ออมต่อเดือน (฿)</label>
+            <input id="goal-monthly-input" type="number" required min="100" placeholder="3000" class="w-full rounded-lg border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+          </div>
+        </div>
+
+        <div class="flex items-center justify-end gap-gutter-sm pt-gutter-xs">
+          <button type="button" onclick="closeGoalModal()" class="px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">ยกเลิก</span>
+          </button>
+          <button type="submit" class="px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary shadow-sm hover:bg-light-on-primary-container">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">บันทึกเป้าหมาย</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const scopePlans = {
+      all: {
+        target: '฿15,000.00',
+        badge: 'ออมแล้ว 74%',
+        saved: 'ออมสะสมเดือนนี้ ฿11,100',
+        remaining: 'อีก ฿3,900 ครบเป้า',
+        incomeRef: 'ฐาน ฿84,200',
+        incomeNum: 84200,
+        tip: 'น้องมีตังค์แนะนำ: ลองแบ่งกำไรร้าน 15% เข้ากองทุนสำรองหมุนเวียน และกัน ฿4,210 ไว้จ่ายภาษีสิ้นปีนะคะ'
+      },
+      shop: {
+        target: '฿10,000.00',
+        badge: 'ออมแล้ว 80%',
+        saved: 'ออมสะสมเดือนนี้ ฿8,000',
+        remaining: 'อีก ฿2,000 ครบเป้า',
+        incomeRef: 'ฐาน ฿64,400',
+        incomeNum: 64400,
+        tip: 'แผนร้านค้า: เดือนนี้กระแสเงินสดร้านแข็งแรงมาก สามารถกันงบซื้อเครื่องชงกาแฟเพิ่มได้ตามแผนค่ะ'
+      },
+      personal: {
+        target: '฿5,000.00',
+        badge: 'ออมแล้ว 62%',
+        saved: 'ออมสะสมเดือนนี้ ฿3,100',
+        remaining: 'อีก ฿1,900 ครบเป้า',
+        incomeRef: 'ฐาน ฿19,800',
+        incomeNum: 19800,
+        tip: 'แผนส่วนตัว: แนะนำตั้งโอนอัตโนมัติเข้าบัญชีออมทรัพย์ทุกวันที่ 1 ของเดือน จะช่วยให้ถึงเป้าเร็วขึ้นค่ะ'
+      }
+    };
+
+    const budgetPresets = {
+      balanced: { needs: 0.50, savings: 0.30, growth: 0.20, wNeeds: 'w-1/2', wSavings: 'w-1/3', wGrowth: 'w-1/5' },
+      saver: { needs: 0.40, savings: 0.40, growth: 0.20, wNeeds: 'w-2/5', wSavings: 'w-2/5', wGrowth: 'w-1/5' },
+      growth: { needs: 0.55, savings: 0.25, growth: 0.20, wNeeds: 'w-3/5', wSavings: 'w-1/4', wGrowth: 'w-1/5' }
+    };
+
+    let currentScope = 'all';
+    let currentPreset = 'balanced';
+
+    function formatTHB(n) {
+      return '฿' + Math.round(n).toLocaleString('en-US');
+    }
+
+    function updateAllocation() {
+      const income = scopePlans[currentScope].incomeNum;
+      const p = budgetPresets[currentPreset];
+      document.getElementById('alloc-needs').textContent = `${formatTHB(income * p.needs)} (${Math.round(p.needs * 100)}%)`;
+      document.getElementById('alloc-savings').textContent = `${formatTHB(income * p.savings)} (${Math.round(p.savings * 100)}%)`;
+      document.getElementById('alloc-growth').textContent = `${formatTHB(income * p.growth)} (${Math.round(p.growth * 100)}%)`;
+
+      document.getElementById('bar-needs').className = `h-full ${p.wNeeds} rounded-full bg-light-primary`;
+      document.getElementById('bar-savings').className = `h-full ${p.wSavings} rounded-full bg-accent`;
+      document.getElementById('bar-growth').className = `h-full ${p.wGrowth} rounded-full bg-light-secondary`;
+    }
+
+    function switchPlanScope(scope) {
+      currentScope = scope;
+      ['all', 'shop', 'personal'].forEach((s) => {
+        const btn = document.getElementById('plan-' + s);
+        if (s === scope) {
+          btn.setAttribute('aria-selected', 'true');
+          btn.className = 'py-gutter-xs px-gutter-sm rounded-full bg-light-surface-container-lowest text-light-primary shadow-sm transition-colors duration-state-change ease-state-change';
+        } else {
+          btn.setAttribute('aria-selected', 'false');
+          btn.className = 'py-gutter-xs px-gutter-sm rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change';
+        }
+      });
+      const d = scopePlans[scope];
+      document.getElementById('plan-target-amount').textContent = d.target;
+      document.getElementById('plan-progress-badge').textContent = d.badge;
+      document.getElementById('plan-saved-label').textContent = d.saved;
+      document.getElementById('plan-remaining-label').textContent = d.remaining;
+      document.getElementById('budget-income-ref').textContent = d.incomeRef;
+      document.getElementById('plan-ai-tip').textContent = d.tip;
+      updateAllocation();
+    }
+
+    function selectBudgetPreset(preset) {
+      currentPreset = preset;
+      ['balanced', 'saver', 'growth'].forEach((key) => {
+        const btn = document.getElementById('preset-' + key);
+        if (key === preset) {
+          btn.className = 'inline-flex items-center gap-gutter-xs bg-light-primary text-light-on-primary px-gutter-md py-gutter-xs rounded-full transition-colors duration-state-change ease-state-change';
+        } else {
+          btn.className = 'inline-flex items-center gap-gutter-xs bg-light-surface-container-low text-light-on-surface border border-light-outline-variant px-gutter-md py-gutter-xs rounded-full transition-colors duration-state-change ease-state-change hover:bg-light-surface-container';
+        }
+      });
+      updateAllocation();
+    }
+
+    function openGoalModal() {
+      document.getElementById('goal-modal').hidden = false;
+    }
+
+    function closeGoalModal() {
+      document.getElementById('goal-modal').hidden = true;
+    }
+
+    function addNewGoal(event) {
+      event.preventDefault();
+      const name = document.getElementById('goal-name-input').value.trim();
+      const target = Number(document.getElementById('goal-target-input').value);
+      const monthly = Number(document.getElementById('goal-monthly-input').value);
+      if (!name || !target || !monthly) return;
+
+      const months = Math.max(1, Math.ceil(target / monthly));
+      const card = document.createElement('article');
+      card.className = 'bg-light-surface-container-lowest rounded-xl p-gutter-md shadow-sm border border-light-outline-variant/50 flex flex-col gap-gutter-sm';
+      card.innerHTML = `
+        <div class="flex items-start justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-10 h-10 rounded-full bg-light-primary-container/25 text-light-primary flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">savings</span>
+            </span>
+            <div>
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface"></h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">เก็บเดือนละ ${formatTHB(monthly)} • อีก ${months} เดือนครบ</p>
+            </div>
+          </div>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary tabular-nums">0%</span>
+        </div>
+        <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden">
+          <div class="h-full w-0 rounded-full bg-light-primary"></div>
+        </div>
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">฿0</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">เป้าหมาย ${formatTHB(target)}</span>
+        </div>
+      `;
+      card.querySelector('h3').textContent = name;
+      document.getElementById('goals-list').appendChild(card);
+      event.target.reset();
+      closeGoalModal();
+    }
+  </script>
+
+
+</body></html>

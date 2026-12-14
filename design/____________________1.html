@@ -1,0 +1,558 @@
+<!DOCTYPE html><html lang="th"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>พูดบันทึกและสแกนบิล — MeeTung (มีตังค์)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4a1936870084db5b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#FACC15',
+        'success': '#006D36',
+        'warning': '#B45309',
+        'light-primary': '#006D36',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#4ADE80',
+        'light-on-primary-container': '#005E2D',
+        'light-secondary': '#00668A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#40C2FD',
+        'light-on-secondary-container': '#004D6A',
+        'light-tertiary': '#735C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#EBBF00',
+        'light-on-tertiary-container': '#624F00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD5',
+        'light-on-error-container': '#930009',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#0B1C30',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#CBDBF5',
+        'light-surface-bright': '#F8F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF4FF',
+        'light-surface-container': '#E5EEFF',
+        'light-surface-container-high': '#DCE9FF',
+        'light-surface-container-highest': '#D3E4FE',
+        'light-on-surface': '#0B1C30',
+        'light-surface-variant': '#D7E7D6',
+        'light-on-surface-variant': '#3D4A3E',
+        'light-outline': '#6D7B6D',
+        'light-outline-variant': '#BCCABB',
+        'light-inverse-surface': '#213145',
+        'light-inverse-on-surface': '#EAF1FF',
+        'light-inverse-primary': '#4DE082',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#6BFB9A',
+        'dark-on-primary': '#003919',
+        'dark-primary-container': '#4ADE80',
+        'dark-on-primary-container': '#005E2D',
+        'dark-secondary': '#7BD0FF',
+        'dark-on-secondary': '#00354A',
+        'dark-secondary-container': '#00A6E0',
+        'dark-on-secondary-container': '#00374D',
+        'dark-tertiary': '#FFDD75',
+        'dark-on-tertiary': '#3C2F00',
+        'dark-tertiary-container': '#EBBF00',
+        'dark-on-tertiary-container': '#624F00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690004',
+        'dark-error-container': '#930009',
+        'dark-on-error-container': '#FFDAD5',
+        'dark-background': '#031427',
+        'dark-on-background': '#D3E4FE',
+        'dark-surface': '#031427',
+        'dark-surface-dim': '#031427',
+        'dark-surface-bright': '#2A3A4F',
+        'dark-surface-container-lowest': '#000F21',
+        'dark-surface-container-low': '#0B1C30',
+        'dark-surface-container': '#102034',
+        'dark-surface-container-high': '#1B2B3F',
+        'dark-surface-container-highest': '#26364A',
+        'dark-on-surface': '#D3E4FE',
+        'dark-surface-variant': '#3D4A3E',
+        'dark-on-surface-variant': '#BCCABB',
+        'dark-outline': '#869486',
+        'dark-outline-variant': '#3D4A3E',
+        'dark-inverse-surface': '#D3E4FE',
+        'dark-inverse-on-surface': '#213145',
+        'dark-inverse-primary': '#006D36',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Mali"', 'sans-serif'],
+        'headline': ['"Mali"', 'sans-serif'],
+        'title': ['"Noto Sans Thai"', 'sans-serif'],
+        'body': ['"Noto Sans Thai"', 'sans-serif'],
+        'label': ['"Noto Sans Thai"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Mali:wght@600;700&amp;family=Noto+Sans+Thai:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @keyframes pulseRing {
+      0% { transform: scale(1); opacity: 0.45; }
+      70% { transform: scale(1.22); opacity: 0; }
+      100% { transform: scale(1.22); opacity: 0; }
+    }
+    .mic-pulse {
+      animation: pulseRing 1.8s cubic-bezier(0.2, 0, 0, 1) infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .mic-pulse { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-light-background text-light-on-background font-body antialiased">
+
+  <div class="min-h-screen w-full max-w-md mx-auto bg-light-surface flex flex-col justify-between pb-gutter-xl">
+
+    <!-- Top App Shell Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant/40 px-page-margin py-gutter-sm flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAvesZHtn6bWB3gM2OTQHZRLDaAqbjT_NoUpIy1QFvz0JqslUiEnKRjkJoKjLDjQmxg39zcgxoEsCqcghwRMgqaFfKM3H3tuvT2Vfndoook0NvUZJFA26VWwIhV2bLseCXEoSFLJ3O-OZGC_o6AP-NLWnUrnkCgljhv0tdLcUjc1hO8yTIVPonJHCu7E3MCNNw0JFfn03_rTGw47W2I9C1UpyYv4cW66fnuEdRA9yJ46_ESPuh8lXgq" alt="น้องมีตังค์ ผู้ช่วยบัญชี" class="w-10 h-10 rounded-full object-cover border-2 border-light-primary-container shadow-sm" data-stitch-original-src="1b5f96e90274389e===../../images/mascot_avatar.jpg">
+        <div class="flex flex-col">
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface leading-none">มีตังค์</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">ผู้ช่วยบัญชีมืออาชีพ</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-xs bg-light-surface-container-low px-gutter-sm py-gutter-xs rounded-full border border-light-outline-variant/50">
+        <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">currency_exchange</span>
+        <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">1 USD = ฿34.50</span>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-md pb-gutter-xl flex flex-col gap-gutter-md">
+
+      <!-- Mode Switcher: Voice Record vs Bill Scan -->
+      <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon" class="w-full">
+        <div role="tablist" aria-label="โหมดบันทึกบัญชี" class="grid grid-cols-2 gap-gutter-xs bg-light-surface-container-high p-gutter-xs rounded-full">
+          <button role="tab" id="tab-voice" aria-selected="true" aria-controls="panel-voice" tabindex="0" onclick="switchMode(&#39;voice&#39;)" class="inline-flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-md rounded-full bg-light-primary text-light-on-primary shadow-sm transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">mic</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">พูดบันทึก</span>
+          </button>
+          <button role="tab" id="tab-scan" aria-selected="false" aria-controls="panel-scan" tabindex="-1" onclick="switchMode(&#39;scan&#39;)" class="inline-flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-md rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">document_scanner</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">สแกนบิล</span>
+          </button>
+        </div>
+
+        <!-- PANEL 1: VOICE RECORDING & AI EXPENSE ANALYSIS -->
+        <div role="tabpanel" id="panel-voice" aria-labelledby="tab-voice" tabindex="0" class="mt-gutter-md flex flex-col gap-gutter-md">
+          <!-- Voice Capture Hero Card -->
+          <section class="bg-light-surface-container-lowest rounded-xl p-gutter-md shadow-sm border border-light-outline-variant/50 flex flex-col items-center text-center gap-gutter-md">
+            <div class="flex flex-col items-center gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface text-balance">เล่าให้น้องมีตังค์ฟังได้เลยค่ะ</span>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                พูดเป็นภาษาไทยหรือบอกยอดเงินต่างประเทศ ระบบจะแยกประเภทบัญชีให้ทันที
+              </p>
+            </div>
+
+            <!-- Interactive Microphone Trigger -->
+            <div class="relative flex items-center justify-center py-gutter-sm">
+              <div id="mic-ring" class="absolute w-24 h-24 rounded-full bg-light-primary-container/40 mic-pulse" aria-hidden="true"></div>
+              <button id="mic-btn" type="button" onclick="toggleMic()" aria-label="แตะเพื่อพูดบันทึกรายการ" class="relative z-10 w-20 h-20 rounded-full bg-light-primary text-light-on-primary shadow-md flex items-center justify-center transition-transform duration-state-change ease-state-change hover:bg-light-on-primary-container active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2">
+                <span id="mic-icon" class="material-symbols-outlined text-display-lg-mobile" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">mic</span>
+              </button>
+            </div>
+
+            <div class="flex items-center gap-gutter-xs">
+              <span id="mic-status-dot" class="w-2 h-2 rounded-full bg-light-tertiary"></span>
+              <span id="mic-status-text" data-design-text-token="label-md" class="font-label text-label-md text-light-primary">กำลังฟัง... แตะเพื่อหยุดหรือลองตัวอย่างด้านล่าง</span>
+            </div>
+
+            <!-- Live Voice Transcript Bubble -->
+            <div class="w-full bg-light-surface-container-low rounded-lg p-gutter-sm border border-light-outline-variant/40 text-left">
+              <div class="flex items-center gap-gutter-xs mb-gutter-xs">
+                <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">graphic_eq</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">ข้อความจากเสียง:</span>
+              </div>
+              <p id="voice-transcript" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-balance">
+                “ซื้อเมล็ดกาแฟคั่วกลางเข้าร้าน 850 บาท จ่ายผ่านบัญชีกสิกร”
+              </p>
+            </div>
+
+            <!-- Quick Example Chips (Tappable Demo) -->
+            <div class="w-full flex flex-col gap-gutter-xs text-left">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">ลองแตะตัวอย่างคำพูด:</span>
+              <div class="flex flex-wrap gap-gutter-xs">
+                <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" onclick="selectVoicePreset(&#39;coffee&#39;)" class="inline-flex items-center gap-gutter-xs bg-light-surface-container-low text-light-on-surface border border-light-outline-variant px-gutter-sm py-gutter-xs rounded-full transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                  <span data-design-text-token="label-md" class="font-label text-label-md">ซื้อเมล็ดกาแฟ 850฿</span>
+                </button>
+                <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" onclick="selectVoicePreset(&#39;lunch&#39;)" class="inline-flex items-center gap-gutter-xs bg-light-surface-container-low text-light-on-surface border border-light-outline-variant px-gutter-sm py-gutter-xs rounded-full transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                  <span data-design-text-token="label-md" class="font-label text-label-md">ข้าวกลางวัน 180฿</span>
+                </button>
+                <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" onclick="selectVoicePreset(&#39;income&#39;)" class="inline-flex items-center gap-gutter-xs bg-light-surface-container-low text-light-on-surface border border-light-outline-variant px-gutter-sm py-gutter-xs rounded-full transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                  <span data-design-text-token="label-md" class="font-label text-label-md">รับเงินค่าออกแบบ 4,500฿</span>
+                </button>
+                <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" onclick="selectVoicePreset(&#39;usd&#39;)" class="inline-flex items-center gap-gutter-xs bg-light-surface-container-low text-light-on-surface border border-light-outline-variant px-gutter-sm py-gutter-xs rounded-full transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+                  <span data-design-text-token="label-md" class="font-label text-label-md">ค่าโฆษณา $25 USD</span>
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <!-- AI Accountant Analysis Result Card -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest rounded-xl p-gutter-md shadow-sm border border-light-outline-variant/60 w-full flex flex-col gap-gutter-md">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <div data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-xs bg-light-tertiary-container/20 text-light-tertiary px-gutter-sm py-gutter-xs rounded-full w-fit">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">auto_awesome</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">AI วิเคราะห์หมวดหมู่ให้แล้วค่ะ</span>
+                </div>
+                <h2 id="ai-title" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">ค่าวัตถุดิบ / ต้นทุนขาย (COGS)</h2>
+              </div>
+              <div class="text-right">
+                <span id="ai-amount" data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-error tabular-nums">-฿850.00</span>
+                <p id="ai-fx-note" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums hidden"></p>
+              </div>
+            </header>
+
+            <!-- Accountant Tip for Beginners -->
+            <div class="bg-light-surface-container-low rounded-lg p-gutter-sm flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-light-primary shrink-0" aria-hidden="true">lightbulb</span>
+              <p id="ai-tip" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface text-pretty">
+                รายการนี้เป็นต้นทุนสินค้าของร้านค้า สามารถนำไปหักค่าใช้จ่ายทางภาษีได้ค่ะ
+              </p>
+            </div>
+
+            <!-- Scope & Bank Account Selection Grid -->
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <div class="bg-light-surface-container-low rounded-lg p-gutter-sm flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">ประเภทสมุดบัญชี</span>
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">storefront</span>
+                  <span id="ai-scope" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">บัญชีร้านค้า</span>
+                </div>
+              </div>
+
+              <div class="bg-light-surface-container-low rounded-lg p-gutter-sm flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">ตัดจากบัญชีธนาคาร</span>
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-body-md text-light-tertiary" aria-hidden="true">account_balance</span>
+                  <span id="ai-bank" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">กสิกรไทย ••4821</span>
+                </div>
+              </div>
+            </div>
+
+            <footer class="flex items-center justify-end gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant/40">
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="showToast(&#39;เปิดหน้าแก้ไขหมวดหมู่บัญชีแล้วค่ะ&#39;)" class="inline-flex items-center justify-center gap-gutter-xs bg-light-surface-container-low text-light-primary border border-light-outline-variant px-gutter-md py-gutter-sm rounded-full transition-colors duration-state-change ease-state-change hover:bg-light-surface-container active:scale-95">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">แก้ไขหมวดหมู่</span>
+              </button>
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="showToast(&#39;บันทึกเข้าสมุดบัญชีเรียบร้อยค่ะ!&#39;)" class="inline-flex items-center justify-center gap-gutter-xs bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm rounded-full shadow-sm transition-colors duration-state-change ease-state-change hover:bg-light-on-primary-container active:scale-95">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">ยืนยันลงบัญชี</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+
+        <!-- PANEL 2: BILL SCANNER & OCR ANALYSIS -->
+        <div role="tabpanel" id="panel-scan" aria-labelledby="tab-scan" tabindex="0" class="mt-gutter-md flex flex-col gap-gutter-md" hidden>
+          <!-- Camera / Receipt Viewfinder Card -->
+          <section class="bg-light-surface-container-lowest rounded-xl p-gutter-md shadow-sm border border-light-outline-variant/50 flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div>
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">สแกนใบเสร็จ / สลิปโอนเงิน</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">AI อ่านยอดเงิน วันที่ และภาษีมูลค่าเพิ่มให้อัตโนมัติ</p>
+              </div>
+              <span class="inline-flex items-center gap-gutter-xs bg-light-tertiary-container/20 text-light-tertiary px-gutter-sm py-gutter-xs rounded-full">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">อ่านบิลสำเร็จ</span>
+              </span>
+            </div>
+
+            <!-- Scanned Receipt Preview Frame -->
+            <div class="relative rounded-lg overflow-hidden bg-light-surface-container-low border border-light-outline-variant/50">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDom543Z_0vlLWMDcIgErQai55b_D8tp8qtuDMXwJ82wOWoHAfia5XThm2wfdYdBIqSI-S_D1wMkanNZEaa8tT8I_33kkwKkbsx-syylR5rs_v7VYPTQYVAuGCqJirVXNkId0iIeGsUS5yhiCunbVWSgEt28o-vjBsAGrtR9GvmFoGy-Hs6y1qI3hHY4UHREq0anrEiH1_TEq2sLCjGrVZ20cv5LZyOqdu9mVa9_ZMWnvGvXBLKcTqIfA" alt="ตัวอย่างใบเสร็จร้านค้าที่สแกนด้วยระบบ OCR" class="w-full h-56 object-cover" data-stitch-original-src="d749a3f17c166d77===../../images/sample_receipt.jpg">
+              <div class="absolute bottom-gutter-sm left-gutter-sm right-gutter-sm bg-light-surface-container-lowest/95 rounded-md p-gutter-sm shadow-sm flex items-center justify-between gap-gutter-sm">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">receipt_long</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">บจก. สตาร์ คอฟฟี่ ซัพพลาย</span>
+                </div>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">14 ธ.ค. 69</span>
+              </div>
+            </div>
+
+            <!-- Camera & Gallery Actions -->
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="showToast(&#39;เปิดกล้องสแกนบิลใหม่แล้วค่ะ&#39;)" class="inline-flex items-center justify-center gap-gutter-xs bg-light-primary text-light-on-primary px-gutter-md py-gutter-sm rounded-full shadow-sm transition-colors duration-state-change ease-state-change hover:bg-light-on-primary-container active:scale-95">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">ถ่ายรูปบิล</span>
+              </button>
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="showToast(&#39;เลือกรูปสลิปจากอัลบั้มเรียบร้อยค่ะ&#39;)" class="inline-flex items-center justify-center gap-gutter-xs bg-light-surface-container-low text-light-primary border border-light-outline-variant px-gutter-md py-gutter-sm rounded-full transition-colors duration-state-change ease-state-change hover:bg-light-surface-container active:scale-95">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_library</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">อัลบั้มรูป</span>
+              </button>
+            </div>
+          </section>
+
+          <!-- Extracted Bill Details Card -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest rounded-xl p-gutter-md shadow-sm border border-light-outline-variant/60 w-full flex flex-col gap-gutter-md">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">ข้อมูลที่สแกนได้</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">ต้นทุนสินค้าและวัตถุดิบ</h3>
+              </div>
+              <div class="text-right">
+                <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-error tabular-nums">-฿850.00</span>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">รวม VAT ฿55.61</p>
+              </div>
+            </header>
+
+            <div class="bg-light-surface-container-low rounded-lg p-gutter-sm flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">เมล็ดกาแฟอาราบิก้า 2 ถุง</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">฿700.00</span>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">แก้วกระดาษ 100 ใบ</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">฿150.00</span>
+              </div>
+            </div>
+
+            <footer class="flex items-center justify-end gap-gutter-sm pt-gutter-xs border-t border-light-outline-variant/40">
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="showToast(&#39;บันทึกข้อมูลจากบิลลงสมุดบัญชีแล้วค่ะ!&#39;)" class="w-full inline-flex items-center justify-center gap-gutter-xs bg-light-primary text-light-on-primary px-gutter-lg py-gutter-sm rounded-full shadow-sm transition-colors duration-state-change ease-state-change hover:bg-light-on-primary-container active:scale-95">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">check</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">ยืนยันลงบัญชีจากบิล</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+      </div>
+
+    </main>
+
+    <!-- Bottom App Navigation Shell -->
+    <nav aria-label="เมนูหลัก" class="sticky bottom-0 z-20 bg-light-surface-container-lowest border-t border-light-outline-variant/40 px-gutter-sm py-gutter-xs grid grid-cols-5 items-center">
+      <a href="#dashboard" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">pie_chart</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">ภาพรวม</span>
+      </a>
+      <a href="#accounts" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">account_balance_wallet</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">บัญชี</span>
+      </a>
+      <a href="#record" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-primary">
+        <span class="w-12 h-8 rounded-full bg-light-primary-container/30 flex items-center justify-center">
+          <span class="material-symbols-outlined text-title-lg text-light-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">mic</span>
+        </span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">บันทึก AI</span>
+      </a>
+      <a href="#ledger" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">receipt_long</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">รายการ</span>
+      </a>
+      <a href="#settings" class="flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">person</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">โปรไฟล์</span>
+      </a>
+    </nav>
+
+    <!-- Confirmation Toast -->
+    <div id="toast" role="status" aria-live="polite" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-30 bg-light-inverse-surface text-light-inverse-on-surface px-gutter-md py-gutter-sm rounded-full shadow-md flex items-center gap-gutter-xs hidden">
+      <span class="material-symbols-outlined text-title-md text-light-tertiary-container" aria-hidden="true">check_circle</span>
+      <span id="toast-msg" data-design-text-token="label-lg" class="font-label text-label-lg">บันทึกเรียบร้อยค่ะ!</span>
+    </div>
+
+  </div>
+
+  <script>
+    const presets = {
+      coffee: {
+        transcript: '“ซื้อเมล็ดกาแฟคั่วกลางเข้าร้าน 850 บาท จ่ายผ่านบัญชีกสิกร”',
+        title: 'ค่าวัตถุดิบ / ต้นทุนขาย (COGS)',
+        amount: '-฿850.00',
+        isIncome: false,
+        fxNote: '',
+        tip: 'รายการนี้เป็นต้นทุนสินค้าของร้านค้า สามารถนำไปหักค่าใช้จ่ายทางภาษีได้ค่ะ',
+        scope: 'บัญชีร้านค้า',
+        bank: 'กสิกรไทย ••4821'
+      },
+      lunch: {
+        transcript: '“กินข้าวกลางวันกับเพื่อน 180 บาท จ่ายเงินสด”',
+        title: 'ค่าอาหารและเครื่องดื่ม',
+        amount: '-฿180.00',
+        isIncome: false,
+        fxNote: '',
+        tip: 'เป็นรายจ่ายส่วนตัว แยกออกจากบัญชีร้านค้าให้เรียบร้อยแล้วค่ะ',
+        scope: 'บัญชีส่วนตัว',
+        bank: 'กระเป๋าเงินสด'
+      },
+      income: {
+        transcript: '“ลูกค้าโอนค่าออกแบบโลโก้ 4,500 บาท เข้าบัญชีไทยพาณิชย์”',
+        title: 'รายได้ค่าบริการ / ฟรีแลนซ์',
+        amount: '+฿4,500.00',
+        isIncome: true,
+        fxNote: '',
+        tip: 'บันทึกเป็นรายรับของร้านค้าเรียบร้อย! อย่าลืมกันเงิน 5% ไว้สำหรับภาษีนะคะ',
+        scope: 'บัญชีร้านค้า',
+        bank: 'ไทยพาณิชย์ ••1904'
+      },
+      usd: {
+        transcript: '“จ่ายค่าโฆษณา Facebook 25 ดอลลาร์ ผ่านบัตรเครดิต”',
+        title: 'ค่าโฆษณาและการตลาดออนไลน์',
+        amount: '-฿862.50',
+        isIncome: false,
+        fxNote: '$25.00 USD (เรท 34.50)',
+        tip: 'แปลงสกุลเงิน USD เป็นบาทให้อัตโนมัติ และจัดเข้าหมวดค่าการตลาดร้านค้าค่ะ',
+        scope: 'บัญชีร้านค้า',
+        bank: 'บัตรเครดิต KTC ••9012'
+      }
+    };
+
+    function switchMode(mode) {
+      const voiceTab = document.getElementById('tab-voice');
+      const scanTab = document.getElementById('tab-scan');
+      const voicePanel = document.getElementById('panel-voice');
+      const scanPanel = document.getElementById('panel-scan');
+
+      if (mode === 'voice') {
+        voiceTab.setAttribute('aria-selected', 'true');
+        voiceTab.className = 'inline-flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-md rounded-full bg-light-primary text-light-on-primary shadow-sm transition-colors duration-state-change ease-state-change';
+        scanTab.setAttribute('aria-selected', 'false');
+        scanTab.className = 'inline-flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-md rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change';
+        voicePanel.removeAttribute('hidden');
+        scanPanel.setAttribute('hidden', '');
+      } else {
+        scanTab.setAttribute('aria-selected', 'true');
+        scanTab.className = 'inline-flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-md rounded-full bg-light-primary text-light-on-primary shadow-sm transition-colors duration-state-change ease-state-change';
+        voiceTab.setAttribute('aria-selected', 'false');
+        voiceTab.className = 'inline-flex items-center justify-center gap-gutter-xs py-gutter-sm px-gutter-md rounded-full text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change';
+        scanPanel.removeAttribute('hidden');
+        voicePanel.setAttribute('hidden', '');
+      }
+    }
+
+    let isListening = true;
+    function toggleMic() {
+      isListening = !isListening;
+      const ring = document.getElementById('mic-ring');
+      const statusDot = document.getElementById('mic-status-dot');
+      const statusText = document.getElementById('mic-status-text');
+      const micIcon = document.getElementById('mic-icon');
+
+      if (isListening) {
+        ring.classList.remove('hidden');
+        statusDot.className = 'w-2 h-2 rounded-full bg-light-tertiary';
+        statusText.textContent = 'กำลังฟัง... แตะเพื่อหยุดหรือลองตัวอย่างด้านล่าง';
+        micIcon.textContent = 'mic';
+      } else {
+        ring.classList.add('hidden');
+        statusDot.className = 'w-2 h-2 rounded-full bg-light-outline';
+        statusText.textContent = 'หยุดฟังชั่วคราว — แตะไมค์เพื่อพูดใหม่';
+        micIcon.textContent = 'mic_off';
+      }
+    }
+
+    function selectVoicePreset(key) {
+      const data = presets[key];
+      if (!data) return;
+      document.getElementById('voice-transcript').textContent = data.transcript;
+      document.getElementById('ai-title').textContent = data.title;
+      const amountEl = document.getElementById('ai-amount');
+      amountEl.textContent = data.amount;
+      amountEl.className = data.isIncome
+        ? 'font-headline text-headline-sm text-light-tertiary tabular-nums'
+        : 'font-headline text-headline-sm text-light-error tabular-nums';
+
+      const fxEl = document.getElementById('ai-fx-note');
+      if (data.fxNote) {
+        fxEl.textContent = data.fxNote;
+        fxEl.classList.remove('hidden');
+      } else {
+        fxEl.classList.add('hidden');
+      }
+
+      document.getElementById('ai-tip').textContent = data.tip;
+      document.getElementById('ai-scope').textContent = data.scope;
+      document.getElementById('ai-bank').textContent = data.bank;
+    }
+
+    let toastTimer;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-msg').textContent = msg;
+      toast.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 2600);
+    }
+  </script>
+
+
+</body></html>
